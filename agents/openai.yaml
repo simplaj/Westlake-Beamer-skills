@@ -1,0 +1,4 @@
+interface:
+  display_name: "Westlake Paper Slides"
+  short_description: "Build Westlake beamer paper and rebuttal decks"
+  default_prompt: "Use $westlake-paper-slides to build a Westlake University beamer deck for this paper or rebuttal."
