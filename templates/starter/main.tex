@@ -1,0 +1,104 @@
+\documentclass[aspectratio=169]{beamer}
+
+\usepackage[UTF8,fontset=fandol]{ctex}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{ragged2e}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+
+\graphicspath{{assets/}{theme/media/}}
+\usetheme[
+  logobg = westlake-logo.pdf,
+  lbadge = westlake-badge-en.pdf,
+  mainbg = westlake-paint-a.png,
+  basebg = westlake-paint-b.png
+]{westlake}
+
+\definecolor{PrimeBlue}{HTML}{1F5A7A}
+\definecolor{PrimeGreen}{HTML}{3F7D5A}
+\definecolor{PrimeRed}{HTML}{B34A48}
+\definecolor{PrimeAmber}{HTML}{B87926}
+\definecolor{PrimeGray}{HTML}{5A6670}
+\definecolor{PrimeLightBlue}{HTML}{E8F1F5}
+\definecolor{PrimeLightGreen}{HTML}{ECF5EF}
+\definecolor{PrimeLightRed}{HTML}{F6EAEA}
+
+\newcommand{\smalltab}{\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.18}}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+
+\title[Short Title]{Talk Title}
+\author[Author]{Author Name}
+\institute[Westlake University]{Westlake University}
+\date{Group Meeting \quad YYYY-MM}
+
+\begin{document}
+
+{
+\setbeamertemplate{headline}{}
+\setbeamertemplate{footline}{}
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north west, xshift=0.5ex, yshift=-0.5em]
+      at (current page.north west)
+      {\includegraphics[height=1.5cm]{westlake-badge-en.pdf}};
+  \end{tikzpicture}
+
+  \centering
+  \vspace*{1.65cm}
+  \begin{beamercolorbox}[wd=.90\paperwidth, sep=.72em, center, rounded=true]{palette tertiary}
+    {\Large\bfseries Talk Title\par}
+  \end{beamercolorbox}
+
+  \vspace{0.95em}
+  {\large Technical Subtitle\par}
+  \vspace{1.05em}
+  {\large Author Name\par}
+  \vspace{0.55em}
+  {\normalsize Westlake University\par}
+  \vspace{0.95em}
+  {\Large YYYY-MM}
+\end{frame}
+}
+
+\section{Mechanism}
+
+\begin{frame}[t]{Declarative Slide Title}
+  \small
+  \begin{block}{Mechanism}
+    Replace this block with a mechanism diagram, equation, result table, or experimental criterion.
+  \end{block}
+
+  \vspace{0.5em}
+  \begin{exampleblock}{Symbol Definitions}
+    Define all symbols used in equations on the same slide.
+  \end{exampleblock}
+\end{frame}
+
+\section{Results}
+
+\begin{frame}[t]{Experimental Result Analysis}
+  \smalltab
+  \begin{tabular}{L{0.30\textwidth}ccc}
+    \toprule
+    Method & Metric A $\uparrow$ & Metric B $\downarrow$ & Evidence \\
+    \midrule
+    Baseline & -- & -- & -- \\
+    Proposed & -- & -- & -- \\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+\section{Conclusion}
+
+\begin{frame}[t]{Methodological Conclusion}
+  \small
+  \begin{block}{Finding}
+    State the supported conclusion and evidence boundary.
+  \end{block}
+\end{frame}
+
+\end{document}

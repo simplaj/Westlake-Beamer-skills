@@ -42,15 +42,45 @@ Gather these before drafting:
 
 ## Theme Setup
 
-Vendor or copy the Westlake theme into the deck workspace so the build is self-contained.
+Vendor or copy the Westlake theme into the deck workspace so the build is self-contained. Prefer the bundled theme assets shipped with this skill before fetching anything from the network.
 
 Recommended layout:
 
 ```text
 deck/
   main.tex
+  beamerthemewestlake.sty
   theme/
+    media/
   assets/
+```
+
+Bundled files in this skill:
+
+```text
+theme/
+  beamerthemewestlake.sty
+  media/
+    westlake-badge-cn.pdf
+    westlake-badge-en.pdf
+    westlake-logo.pdf
+    westlake-paint-a.png
+    westlake-paint-b.png
+  upstream/
+    beamertheme-westlake.dtx
+    beamertheme-westlake.ins
+templates/starter/
+  main.tex
+  latexmkrc
+```
+
+For an out-of-the-box deck, copy these into the deck directory:
+
+```bash
+cp -R /path/to/westlake-paper-slides/templates/starter/. deck/
+cp /path/to/westlake-paper-slides/theme/beamerthemewestlake.sty deck/
+mkdir -p deck/theme
+cp -R /path/to/westlake-paper-slides/theme/media deck/theme/
 ```
 
 Use the theme directly in the preamble:
